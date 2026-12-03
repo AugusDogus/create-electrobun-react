@@ -3,7 +3,7 @@
 > [!IMPORTANT]  
 > This repository is still very much in progress. Expect breaking changes and incomplete features as development continues.
 
-A starter template for building desktop applications with Electrobun and React. It provides a solid foundation with modern tooling and best practices out of the box.
+A starter template for desktop apps built with Electrobun, React, TypeScript, and Bun.
 
 ## Installation
 
@@ -39,22 +39,20 @@ bun run build
 This starter includes tooling and configurations for:
 
 - **[Electrobun](https://electrobun.dev)** - Cross-platform desktop app framework
-- **[React 18](https://react.dev)** - Modern UI library with hooks and concurrent features
+- **[React 18](https://react.dev)** - UI library
 - **[TypeScript](https://typescriptlang.org)** - Static type checking for JavaScript
-- **[Bun](https://bun.sh)** - Fast all-in-one JavaScript runtime and package manager
+- **[Bun](https://bun.sh)** - JavaScript runtime, bundler, and package manager
 
 ### Apps and Packages
 
 - `src/bun`: Main Electrobun process that creates and manages desktop windows
-- `src/mainview`: React application with TypeScript and modern component patterns
+- `src/mainview`: React UI, written in TypeScript
 
 ### Features
 
-- 🚀 **Fast Development** - Hot module replacement with Bun's lightning-fast bundler
-- 🎯 **Type Safety** - Full TypeScript support across the entire application
-- 🏗️ **Modern React** - Hooks, functional components, and React 18 features
-- 🖥️ **Native Desktop** - Cross-platform desktop application with native performance
-- 📦 **Zero Config** - Sensible defaults with the ability to customize when needed
+- Hot module replacement through Bun's bundler
+- TypeScript in both the main process and the view
+- Cross-platform desktop builds through Electrobun
 
 ## Project Structure
 
@@ -95,7 +93,7 @@ bun test
 
 ## Building Your App
 
-This template provides a solid foundation for building desktop applications. You can:
+Common next steps:
 
 1. **Add new React components** in `src/mainview/components/`
 2. **Extend the main process** in `src/bun/index.ts` for native integrations
